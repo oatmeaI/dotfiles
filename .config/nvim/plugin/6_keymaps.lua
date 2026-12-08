@@ -51,11 +51,6 @@ vmap("<up>",    "10k",              "skip up")
 vmap("gy",      "\"*y",             "yank to system clipboard")
 vmap("gp",      "\"*p",             "paste from system clipboard")
 
-nmap("<c-j>",   Walk("Down"),       "treewalker down",  { silent = true })
-nmap("<c-k>",   Walk("Up"),         "treewalker up",    { silent = true })
-nmap("<c-h>",   Walk("Left"),       "treewalker left",  { silent = true })
-nmap("<c-l>",   Walk("Right"),      "treewalker right", { silent = true })
-
 --> Leader Maps <--
 -- Basics
 lmap("k",       ":w<cr>",           "write buffer")

@@ -6,8 +6,8 @@ Pack({
     setup = true,
     config = {
         formatters_by_ft = {
-            typescript = { "eslint_d", "prettier", stop_after_first = true },
-            typescriptreact = { "eslint_d", "prettier", stop_after_first = true },
+            typescript = { "tsseriver", "eslint_d", "prettier", stop_after_first = true },
+            typescriptreact = { "tsseriver", "eslint_d", "prettier", stop_after_first = true },
             javascript = { "eslint_d", "prettier", stop_after_first = true },
             lua = { "stylua", stop_after_first = true },
         },
