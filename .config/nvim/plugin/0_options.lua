@@ -63,8 +63,8 @@ vim.o.smoothscroll      = true
 -- I'll probably play around with the other settings a bit.
 -- See :h vim.diagnostic.opts
 vim.diagnostic.config({
-    -- virtual_text = false,
-    virtual_lines = { current_line = true },
+    virtual_text = { current_line = true },
+    -- virtual_lines = { current_line = true },
     jump = { float = true },
     update_in_insert = false,
     underline = true,

@@ -50,6 +50,7 @@ vmap("<up>",    "10k",              "skip up")
 
 vmap("gy",      "\"*y",             "yank to system clipboard")
 vmap("gp",      "\"*p",             "paste from system clipboard")
+vmap("gb",       Pickers.GitHistory, "paste from system clipboard")
 
 --> Leader Maps <--
 -- Basics
@@ -57,6 +58,8 @@ lmap("k",       ":w<cr>",           "write buffer")
 lmap("K",       ":noa w<cr>",       "write buffer without running autocommands")
 lmap("j",       ToggleExplorer,     "toggle file explorer")
 lmap("l",       ToggleTerminal,     "toggle floating terminal")
+lmap("n",       ToggleContext,      "toggle treesitter context")
+lmap("rr",      ":restart<cr>",     "restart nvim")
 
 -- Searching
 lmap("<space>", Pickers.Files,      "pick files")
@@ -70,10 +73,6 @@ lmap("fb",      Pickers.Buffers,    "pick open buffers")
 lmap("fm",      Pickers.Marks,      "pick marks")
 
 lmap(",c",      Pickers.Colors,     "pick colorscheme")
-
--- Sessions
-lmap("sn",      CreateSession,      "create new session")
-lmap("sl",      PickSession,        "pick session to load")
 
 -- Windows
 lmap("wd",      "<c-w>c",           "close current window")

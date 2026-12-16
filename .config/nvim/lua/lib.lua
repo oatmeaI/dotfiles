@@ -75,14 +75,6 @@ function Jump()
     require("flash").jump()
 end
 
-function CreateSession()
-    require("nvim-possession").new()
-end
-
-function PickSession()
-    require("nvim-possession").list()
-end
-
 function SaveSession()
     -- TODO: kinda annoying to pass these config values here, probably a better way
     vim.cmd.mksession({ args = { vim.fn.stdpath("data") .. "/sessions/" .. vim.g.sessions }, bang = true })
@@ -122,6 +114,10 @@ end
 
 function ToggleTerminal()
     vim.cmd("ToggleTerm")
+end
+
+function ToggleContext()
+    vim.cmd("TSContext toggle")
 end
 
 function ToggleMark()
