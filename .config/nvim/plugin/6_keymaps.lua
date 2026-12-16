@@ -32,7 +32,7 @@ nmap("p",      '""p',               "paste from unnamed register")
 --> Basic Nav Etc <-- 
 tmap("<esc>",   HideTerminal,       "hide terminal")
 
-nmap("qq",      ":qa!<cr>",         "quit")
+nmap("qq",      ":qa<cr>",         "quit")
 nmap("<s-tab>", "<c-w>h",           "focus west window")
 nmap("<tab>",   "<c-w>l",           "focus east window")
 nmap("<c-p>",   "<c-i>",            "jump forward")

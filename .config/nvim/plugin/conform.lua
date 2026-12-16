@@ -6,14 +6,13 @@ Pack({
     setup = true,
     config = {
         formatters_by_ft = {
-            typescript = { "tsseriver", "eslint_d", "prettier", stop_after_first = true },
-            typescriptreact = { "tsseriver", "eslint_d", "prettier", stop_after_first = true },
-            javascript = { "eslint_d", "prettier", stop_after_first = true },
+            typescript = { "oxfmt", "oxlint" },
+            typescriptreact = { "oxfmt", "oxlint" },
+            javascript = { "oxfmt", "oxlint" },
             lua = { "stylua", stop_after_first = true },
         },
-        format_on_save = {
+        format_after_save = {
             timeout_ms = 5000,
-            lsp_format = "fallback",
         },
     },
 })

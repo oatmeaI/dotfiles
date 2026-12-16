@@ -1,2 +1,2 @@
--- Helps with LSP setup. Not certain if I need this anymore, actually.
+-- Setup LSP stuff. Without, Mason can't configure LSP servers for me.
 Pack("neovim/nvim-lspconfig")

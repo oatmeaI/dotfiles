@@ -1,9 +1,3 @@
--- Save all when focus lost
-AutoCmd("FocusLost", { command = "lua pcall(vim.cmd('wall'))" })
-
--- Save all when quitting
-AutoCmd("VimLeavePre", { command = "lua pcall(vim.cmd('wall'))" })
-
 -- Load .session.vim if it exists in the current dir on startup
 AutoCmd("VimEnter", {
     callback = function()
@@ -40,3 +34,14 @@ AutoCmd("TextYankPost", {
         vim.hl.on_yank({ higroup = "Visual", timeout = 300 })
     end,
 })
+
+-- Start Treesitter for supported filetypes
+AutoCmd("FileType", {
+    pattern = { "typescript", "typescriptreact", "javascript", "python", "lua" },
+    callback = function()
+        vim.treesitter.start()
+    end,
+})
+
+-- Auto-read changes to files
+AutoCmd("FocusGained", { command = ":checktime" })

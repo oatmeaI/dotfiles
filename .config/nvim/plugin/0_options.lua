@@ -22,6 +22,7 @@ vim.o.confirm           = true                      -- Show confirmation dialog 
 vim.o.autoread          = true                      -- Automatically load changes to buffers
 vim.o.foldmethod        = "expr"                    -- This + line below: use Treesitter for folding
 vim.o.foldexpr          = "v:lua.vim.treesitter.foldexpr()"
+vim.o.autowriteall      = true                      -- Autosave all the time
 vim.o.foldlevel         = 999                       -- Folds start open
 vim.o.winborder         = "rounded"                 -- Rounded borders everywhere
 vim.o.pumborder         = "rounded"
@@ -54,13 +55,17 @@ vim.o.list              = true                      -- Shows text indicators def
 vim.o.listchars         = 'extends:…,nbsp:␣,precedes:…,tab:> '
 vim.o.completeopt       = 'menuone,noselect,fuzzy,nosort'   -- Configure auto-complete behavior; see :h completeopts 
 vim.o.formatlistpat     = [[^\s*[0-9\-\+\*]\+[\.\)]*\s\+]]  -- Consider any of digit, -, +, *, maybe followed by punctuation, followed by space, as the start of a list
+vim.o.jumpoptions       = 'stack,view'              -- Tweak jumplist behavior
+vim.o.smoothscroll      = true
 
 -- stylua: ignore end
 -- Configure LSP diagnostics. Mostly for the icons.
 -- I'll probably play around with the other settings a bit.
 -- See :h vim.diagnostic.opts
 vim.diagnostic.config({
-    virtual_text = false,
+    -- virtual_text = false,
+    virtual_lines = { current_line = true },
+    jump = { float = true },
     update_in_insert = false,
     underline = true,
     severity_sort = true,

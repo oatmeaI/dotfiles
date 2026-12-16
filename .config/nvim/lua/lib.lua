@@ -8,12 +8,6 @@ function AutoCmd(trigger, opts)
     vim.api.nvim_create_autocmd(trigger, opts)
 end
 
-function Walk(dir)
-    return function()
-        vim.cmd("Treewalker " .. dir)
-    end
-end
-
 function Zoom()
     MiniMisc.zoom()
 end

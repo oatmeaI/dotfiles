@@ -1,7 +1,7 @@
-local later = MiniDeps.now
+local now = MiniDeps.now
 
 -- TODO: This is ripped from MiniMax - work to understand better
-later(function()
+now(function()
     -- Customize post-processing of LSP responses for a better user experience.
     -- Don't show 'Text' suggestions (usually noisy) and show snippets last.
     local process_items_opts = { kind_priority = { Text = -1, Snippet = 99 } }
