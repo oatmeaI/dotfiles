@@ -6,9 +6,9 @@ Pack({
     setup = true,
     config = {
         formatters_by_ft = {
-            typescript = { "eslint_d", "prettier" },
-            typescriptreact = { "eslint_d", "prettier" },
-            javascript = { "eslint_d", "prettier" },
+            typescript = { "prettier" },
+            typescriptreact = { "prettier" },
+            javascript = { "prettier" },
             lua = { "stylua", stop_after_first = true },
         },
         format_after_save = {
